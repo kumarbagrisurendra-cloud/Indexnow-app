@@ -1,5 +1,11 @@
 {
   "appId": "com.filmybaate.indexnow",
   "appName": "IndexNow Submitter",
-  "webDir": "www"
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
 }
+
