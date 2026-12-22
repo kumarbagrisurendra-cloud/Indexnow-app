@@ -2,9 +2,9 @@
   "name": "indexnow-app",
   "version": "1.0.0",
   "description": "IndexNow Android App",
-  "main": "index.html",
+  "main": "Index.html",
   "scripts": {
-    "build": "mkdir -p www && cp index.html www/index.html"
+    "build": "mkdir -p www && cp Index.html www/Index.html"
   },
   "dependencies": {
     "@capacitor/android": "^6.0.0",
